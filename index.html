@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Portfolio</title>
+
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: black;
+    margin: 20px;
+  }
+
+  h1 {
+    color: blue;
+  }
+
+  img {
+    width: 200px;
+  }
+
+  iframe {
+    width: 400px;
+    height: 250px;
+  }
+
+  input, textarea {
+    display: block;
+    margin-bottom: 10px;
+    padding: 5px;
+  }
+</style>
+</head>
+<body>
+
+  <h1>Portfolio</h1>
+
+  <p>รหัสนิสิต (Student ID): <span id="stdid">68011217012</span></p>
+  <p>ชื่อ (Name): <span id="name">นางสาวพิมพิศา แคนหนอง</span></p>
+
+  <h2>รูปภาพ</h2>
+  <img src="S__15581189.jpg" alt="my picture">
+
+  <h2>วิดีโอ</h2>
+  <iframe src="<iframe width="560" height="315" src="https://www.youtube.com/embed/F28Apz_wVOA?si=Xmh5nEQOJ271TkSQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>" title="video"></iframe>
+
+  <h2>ฟอร์มติดต่อ</h2>
+  <form>
+    <label>ชื่อ:</label>
+    <input type="text" name="fname">
+
+    <label>อีเมล:</label>
+    <input type="email" name="femail">
+
+    <label>ข้อความ:</label>
+    <textarea name="fmsg" rows="4"></textarea>
+
+    <button type="submit">ส่ง</button>
+  </form>
+
+</body>
+</html>
